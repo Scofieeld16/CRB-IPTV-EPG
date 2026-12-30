@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-30T16:33:13.325192+00:00",
+  "description": "Sources retained for later review; currently no confirmed mapped IDs with programme records.",
+  "sources": [
+    {
+      "id": "teleonline",
+      "name": "Teleonline EPG",
+      "url": "https://teleonline.github.io/epg/epg.xml.gz",
+      "format": "xmltv-gzip",
+      "priority": 30,
+      "refreshHours": 24
+    }
+  ]
+}

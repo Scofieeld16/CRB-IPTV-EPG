@@ -1,0 +1,5 @@
+﻿targetId,targetLabel,sourceId,sourceChannelId,displayNames,programmeCount,score,matchType,matchedDisplayName
+AlNahar.eg@SD,Al Nahar,arabic-epg,AlNaharDrama.eg@SD,النهار دراما,24,86,name-contains,النهار دراما
+CBCSofra.eg@SD,CBC Sofra,arabic-epg,CBC.eg@SD,سي بي سي,111,86,name-contains,سي بي سي
+OnDrama.eg@SD,ON Drama,arabic-epg,beINDrama1.qa@SD,بي إن دراما,21,82,fuzzy-name,بي إن دراما
+TV8.dz@SD,TV8 Algeria,arabic-epg,TV3.dz@SD,الجزائرية الثالثة,21,87,fuzzy-name,الجزائرية الثالثة

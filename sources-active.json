@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-30T16:33:13.325192+00:00",
+  "activeOnly": true,
+  "description": "Only upstream XMLTV feeds with confirmed programme coverage for mapped CRB channel IDs.",
+  "sources": [
+    {
+      "id": "bein-mena",
+      "name": "beIN Sports MENA EPG",
+      "url": "https://al7omed.github.io/bein-epg/guide.xml",
+      "format": "xmltv",
+      "priority": 10,
+      "refreshHours": 12
+    },
+    {
+      "id": "arabic-epg",
+      "name": "Arabic EPG",
+      "url": "https://raw.githubusercontent.com/iimnm/arabic-epg/output/guide.xml.gz",
+      "format": "xmltv-gzip",
+      "priority": 20,
+      "refreshHours": 24
+    }
+  ],
+  "mapping": "channels-map-active.json"
+}

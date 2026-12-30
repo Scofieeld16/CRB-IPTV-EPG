@@ -33,11 +33,13 @@ jobs:
         run: python scripts/build_map_json.py
       - name: Validate upstream XMLTV sources and channel map
         run: python scripts/validate_sources.py
+      - name: Build active EPG config for CRB app
+        run: python scripts/build_active_config.py
       - name: Publish non-sensitive coverage report
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add channels-map.json reports/coverage.json
+          git add channels-map.json channels-map-active.json channels-map-active.csv channels-map-pending.csv sources-active.json sources-pending.json reports/coverage.json
           if git diff --cached --quiet; then
             echo "Coverage report unchanged."
           else

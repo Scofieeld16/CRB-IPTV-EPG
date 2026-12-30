@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Patch a locally downloaded Ugeen M3U with verified tvg-id aliases.
+"""Patch a locally downloaded Ugeen M3U with programme-confirmed tvg-id aliases.
 
 The source playlist is never uploaded. Only the generated local file contains
 stream URLs and should remain private.
@@ -24,7 +24,7 @@ def load_map(path: Path) -> dict[str, str]:
     with path.open(encoding="utf-8-sig", newline="") as f:
         for row in csv.DictReader(f):
             name, tvg_id = row["playlist_name"].strip(), row["tvg_id"].strip()
-            # Only apply high-confidence aliases automatically; medium rows remain review candidates.
+            # Only apply high-confidence aliases from the active, programme-confirmed map.
             if not name or not tvg_id or row.get("confidence", "").strip().lower() != "high":
                 continue
             key = norm(name)
@@ -82,7 +82,7 @@ def main() -> int:
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("input",type=Path,help="Local Ugeen M3U file")
     ap.add_argument("output",type=Path,help="Patched M3U output (keep private)")
-    ap.add_argument("--map",type=Path,default=Path(__file__).resolve().parents[1]/"channels-map.csv")
+    ap.add_argument("--map",type=Path,default=Path(__file__).resolve().parents[1]/"channels-map-active.csv")
     args=ap.parse_args()
     try:
         mapped,unmapped,legacy=patch(args.input,args.output,args.map)

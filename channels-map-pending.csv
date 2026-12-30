@@ -1,0 +1,18 @@
+playlist_name,tvg_id,source,confidence,notes
+beIN Sport Global,beINSports.qa@MENA,al7omed/bein-epg,medium,Generic beIN Sports feed; verify against actual channel identity.
+OSN YaHala  HD,OSNYahala.ae@SD,iiMNM/arabic-epg,medium,Name alias appears close to the upstream channel name; verify programme coverage.
+[OSN] Mezze,OSNMezze.ae@SD,iiMNM/arabic-epg,medium,Name alias appears close to the upstream channel name; verify programme coverage.
+OSN  Hala Bil Araby,OSNYahalaBilArabi.ae@SD,iiMNM/arabic-epg,medium,Name alias appears close to the upstream channel name; verify programme coverage.
+[OSN] OSN Comedy,OSNComedy.ae@SD,iiMNM/arabic-epg,medium,Name alias appears close to the upstream channel name; verify programme coverage.
+OSN  Movies Action,OSNMoviesAction.ae@SD,iiMNM/arabic-epg,medium,Name alias appears close to the upstream channel name; verify programme coverage.
+OSN: osn showcase,OSNShowcase.ae@SD,iiMNM/arabic-epg,medium,Name alias appears close to the upstream channel name; verify programme coverage.
+Algerian:ELHAYA-ALGERIE,ElHayatTV.dz@SD,iiMNM/arabic-epg,high,
+Algerian: ALGERIE4,TV4.dz@SD,iiMNM/arabic-epg,high,
+Algerian: ALGERIE5,TV5.dz@SD,iiMNM/arabic-epg,high,
+Algerian: Algerie 8 EDHAKIRA,TV8.dz@SD,iiMNM/arabic-epg,high,
+AR: AL JAZEERA MUBASHER,AlJazeeraMubasher.qa@SD,iiMNM/arabic-epg,high,
+AR:CBC Sofra,CBCSofra.eg@SD,iiMNM/arabic-epg,high,
+AR: ON Drama,OnDrama.eg@SD,iiMNM/arabic-epg,high,
+AR: Alhayah,AlhayatTV.eg@SD,iiMNM/arabic-epg,high,
+AR:Alnahar,AlNahar.eg@SD,iiMNM/arabic-epg,high,
+AR: Nile News,NileNews.eg@SD,iiMNM/arabic-epg,high,

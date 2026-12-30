@@ -1,0 +1,361 @@
+{
+  "generatedAt": "2026-12-30T16:22:22.837158+00:00",
+  "purpose": "Read-only audit of uncovered CRB IPTV channel IDs against upstream XMLTV source channel IDs, display names and programme counts.",
+  "targets": [
+    {
+      "id": "AlJazeeraMubasher.qa@SD",
+      "label": "Al Jazeera Mubasher",
+      "aliases": [
+        "Al Jazeera Mubasher",
+        "Al-Jazeera Mubasher",
+        "Aljazeera Mubasher",
+        "الجزيرة مباشر"
+      ]
+    },
+    {
+      "id": "AlNahar.eg@SD",
+      "label": "Al Nahar",
+      "aliases": [
+        "Al Nahar",
+        "Al-Nahar",
+        "Al Nahar TV",
+        "Al-Nahar TV",
+        "النهار"
+      ]
+    },
+    {
+      "id": "AlhayatTV.eg@SD",
+      "label": "Al Hayat TV (Egypt)",
+      "aliases": [
+        "Alhayat TV",
+        "Al Hayat TV",
+        "Al-Hayat TV",
+        "Al Hayah",
+        "الحياة"
+      ]
+    },
+    {
+      "id": "CBCSofra.eg@SD",
+      "label": "CBC Sofra",
+      "aliases": [
+        "CBC Sofra",
+        "CBC Sofra TV",
+        "سي بي سي سفرة"
+      ]
+    },
+    {
+      "id": "ElHayatTV.dz@SD",
+      "label": "El Hayat TV (Algeria)",
+      "aliases": [
+        "El Hayat TV",
+        "El-Hayat TV",
+        "El Hayat Algeria",
+        "ELHAYATTV",
+        "قناة الحياة"
+      ]
+    },
+    {
+      "id": "NileNews.eg@SD",
+      "label": "Nile News",
+      "aliases": [
+        "Nile News",
+        "Nile News Channel",
+        "Nile TV News",
+        "النيل للأخبار",
+        "قناة النيل للأخبار"
+      ]
+    },
+    {
+      "id": "OnDrama.eg@SD",
+      "label": "ON Drama",
+      "aliases": [
+        "ON Drama",
+        "OnDrama",
+        "ON E Drama",
+        "أون دراما"
+      ]
+    },
+    {
+      "id": "TV4.dz@SD",
+      "label": "TV4 Algeria",
+      "aliases": [
+        "TV4",
+        "TV 4",
+        "Tamazight TV",
+        "الجزائرية الرابعة",
+        "تمازيغت"
+      ]
+    },
+    {
+      "id": "TV5.dz@SD",
+      "label": "TV5 Algeria",
+      "aliases": [
+        "TV5",
+        "TV 5",
+        "Coran TV",
+        "Quran TV",
+        "الجزائرية الخامسة",
+        "قناة القرآن الكريم"
+      ]
+    },
+    {
+      "id": "TV8.dz@SD",
+      "label": "TV8 Algeria",
+      "aliases": [
+        "TV8",
+        "TV 8",
+        "El-Dhakira TV",
+        "Dhakira TV",
+        "الذاكرة",
+        "الجزائرية الثامنة"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "arabic-epg",
+      "name": "Arabic EPG",
+      "url": "https://raw.githubusercontent.com/iimnm/arabic-epg/output/guide.xml.gz",
+      "ok": true,
+      "channelCount": 308,
+      "programmeCount": 27157,
+      "targets": [
+        {
+          "targetId": "AlJazeeraMubasher.qa@SD",
+          "targetLabel": "Al Jazeera Mubasher",
+          "candidates": []
+        },
+        {
+          "targetId": "AlNahar.eg@SD",
+          "targetLabel": "Al Nahar",
+          "candidates": [
+            {
+              "sourceChannelId": "AlNaharDrama.eg@SD",
+              "displayNames": [
+                "النهار دراما"
+              ],
+              "programmeCount": 24,
+              "programmeRange": {
+                "firstStart": "20261231000000 +0000",
+                "lastStop": "20270101000000 +0000"
+              },
+              "score": 86,
+              "matchType": "name-contains",
+              "matchedDisplayName": "النهار دراما"
+            }
+          ]
+        },
+        {
+          "targetId": "AlhayatTV.eg@SD",
+          "targetLabel": "Al Hayat TV (Egypt)",
+          "candidates": []
+        },
+        {
+          "targetId": "CBCSofra.eg@SD",
+          "targetLabel": "CBC Sofra",
+          "candidates": [
+            {
+              "sourceChannelId": "CBC.eg@SD",
+              "displayNames": [
+                "سي بي سي"
+              ],
+              "programmeCount": 111,
+              "programmeRange": {
+                "firstStart": "20261230020000 +0000",
+                "lastStop": "20270101065000 +0000"
+              },
+              "score": 86,
+              "matchType": "name-contains",
+              "matchedDisplayName": "سي بي سي"
+            }
+          ]
+        },
+        {
+          "targetId": "ElHayatTV.dz@SD",
+          "targetLabel": "El Hayat TV (Algeria)",
+          "candidates": []
+        },
+        {
+          "targetId": "NileNews.eg@SD",
+          "targetLabel": "Nile News",
+          "candidates": []
+        },
+        {
+          "targetId": "OnDrama.eg@SD",
+          "targetLabel": "ON Drama",
+          "candidates": [
+            {
+              "sourceChannelId": "beINDrama1.qa@SD",
+              "displayNames": [
+                "بي إن دراما"
+              ],
+              "programmeCount": 21,
+              "programmeRange": {
+                "firstStart": "20270101000000 +0000",
+                "lastStop": "20270102000000 +0000"
+              },
+              "score": 82,
+              "matchType": "fuzzy-name",
+              "matchedDisplayName": "بي إن دراما"
+            }
+          ]
+        },
+        {
+          "targetId": "TV4.dz@SD",
+          "targetLabel": "TV4 Algeria",
+          "candidates": []
+        },
+        {
+          "targetId": "TV5.dz@SD",
+          "targetLabel": "TV5 Algeria",
+          "candidates": []
+        },
+        {
+          "targetId": "TV8.dz@SD",
+          "targetLabel": "TV8 Algeria",
+          "candidates": [
+            {
+              "sourceChannelId": "TV3.dz@SD",
+              "displayNames": [
+                "الجزائرية الثالثة"
+              ],
+              "programmeCount": 21,
+              "programmeRange": {
+                "firstStart": "20261230050000 +0000",
+                "lastStop": "20270102050000 +0000"
+              },
+              "score": 87,
+              "matchType": "fuzzy-name",
+              "matchedDisplayName": "الجزائرية الثالثة"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bein-mena",
+      "name": "beIN Sports MENA EPG",
+      "url": "https://al7omed.github.io/bein-epg/guide.xml",
+      "ok": true,
+      "channelCount": 39,
+      "programmeCount": 2634,
+      "targets": [
+        {
+          "targetId": "AlJazeeraMubasher.qa@SD",
+          "targetLabel": "Al Jazeera Mubasher",
+          "candidates": []
+        },
+        {
+          "targetId": "AlNahar.eg@SD",
+          "targetLabel": "Al Nahar",
+          "candidates": []
+        },
+        {
+          "targetId": "AlhayatTV.eg@SD",
+          "targetLabel": "Al Hayat TV (Egypt)",
+          "candidates": []
+        },
+        {
+          "targetId": "CBCSofra.eg@SD",
+          "targetLabel": "CBC Sofra",
+          "candidates": []
+        },
+        {
+          "targetId": "ElHayatTV.dz@SD",
+          "targetLabel": "El Hayat TV (Algeria)",
+          "candidates": []
+        },
+        {
+          "targetId": "NileNews.eg@SD",
+          "targetLabel": "Nile News",
+          "candidates": []
+        },
+        {
+          "targetId": "OnDrama.eg@SD",
+          "targetLabel": "ON Drama",
+          "candidates": []
+        },
+        {
+          "targetId": "TV4.dz@SD",
+          "targetLabel": "TV4 Algeria",
+          "candidates": []
+        },
+        {
+          "targetId": "TV5.dz@SD",
+          "targetLabel": "TV5 Algeria",
+          "candidates": []
+        },
+        {
+          "targetId": "TV8.dz@SD",
+          "targetLabel": "TV8 Algeria",
+          "candidates": []
+        }
+      ]
+    },
+    {
+      "id": "teleonline",
+      "name": "Teleonline EPG",
+      "url": "https://teleonline.github.io/epg/epg.xml.gz",
+      "ok": true,
+      "channelCount": 719,
+      "programmeCount": 88521,
+      "targets": [
+        {
+          "targetId": "AlJazeeraMubasher.qa@SD",
+          "targetLabel": "Al Jazeera Mubasher",
+          "candidates": []
+        },
+        {
+          "targetId": "AlNahar.eg@SD",
+          "targetLabel": "Al Nahar",
+          "candidates": []
+        },
+        {
+          "targetId": "AlhayatTV.eg@SD",
+          "targetLabel": "Al Hayat TV (Egypt)",
+          "candidates": []
+        },
+        {
+          "targetId": "CBCSofra.eg@SD",
+          "targetLabel": "CBC Sofra",
+          "candidates": []
+        },
+        {
+          "targetId": "ElHayatTV.dz@SD",
+          "targetLabel": "El Hayat TV (Algeria)",
+          "candidates": []
+        },
+        {
+          "targetId": "NileNews.eg@SD",
+          "targetLabel": "Nile News",
+          "candidates": []
+        },
+        {
+          "targetId": "OnDrama.eg@SD",
+          "targetLabel": "ON Drama",
+          "candidates": []
+        },
+        {
+          "targetId": "TV4.dz@SD",
+          "targetLabel": "TV4 Algeria",
+          "candidates": []
+        },
+        {
+          "targetId": "TV5.dz@SD",
+          "targetLabel": "TV5 Algeria",
+          "candidates": []
+        },
+        {
+          "targetId": "TV8.dz@SD",
+          "targetLabel": "TV8 Algeria",
+          "candidates": []
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Exact IDs are the only automatically definitive matches.",
+    "Name matches are candidates for human review; this script does not alter channels-map.json or channels-map.csv.",
+    "A source can contain a channel record but zero programmes; programmeCount is reported separately."
+  ]
+}
