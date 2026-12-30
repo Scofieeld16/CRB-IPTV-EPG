@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "description": "Upstream XMLTV sources consumed directly by CRB IPTV. This repository stores URLs and channel-name mappings only; it does not mirror upstream EPG programme data.",
+  "sources": [
+    {
+      "id": "arabic-epg",
+      "name": "Arabic EPG",
+      "url": "https://raw.githubusercontent.com/iimnm/arabic-epg/output/guide.xml.gz",
+      "format": "xmltv-gzip",
+      "priority": 20,
+      "refreshHours": 24
+    },
+    {
+      "id": "bein-mena",
+      "name": "beIN Sports MENA EPG",
+      "url": "https://al7omed.github.io/bein-epg/guide.xml",
+      "format": "xmltv",
+      "priority": 10,
+      "refreshHours": 12
+    },
+    {
+      "id": "teleonline",
+      "name": "Teleonline EPG",
+      "url": "https://teleonline.github.io/epg/epg.xml.gz",
+      "format": "xmltv-gzip",
+      "priority": 30,
+      "refreshHours": 24
+    }
+  ],
+  "mapping": "channels-map.json"
+}

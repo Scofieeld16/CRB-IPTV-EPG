@@ -1,0 +1,46 @@
+name: Validate CRB EPG sources
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 4 * * *"
+  push:
+    paths:
+      - "channels-map.csv"
+      - "sources.json"
+      - "scripts/**"
+      - ".github/workflows/validate-sources.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crb-epg-validation
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Export channel map for CRB IPTV
+        run: python scripts/build_map_json.py
+      - name: Validate upstream XMLTV sources and channel map
+        run: python scripts/validate_sources.py
+      - name: Publish non-sensitive coverage report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add channels-map.json reports/coverage.json
+          if git diff --cached --quiet; then
+            echo "Coverage report unchanged."
+          else
+            git commit -m "chore(epg): refresh source coverage report"
+            git push
+          fi

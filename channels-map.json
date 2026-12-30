@@ -1,0 +1,602 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-30T15:44:01.522400+00:00",
+  "normalization": "Unicode NFKD, case-fold, remove combining marks, collapse non-word characters",
+  "aliasCount": 99,
+  "aliases": {
+    "bein sports full hd 1": {
+      "tvgId": "beINSports1.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS Full HD 1"
+    },
+    "bein sports 1 h265": {
+      "tvgId": "beINSports1.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 1 [H265]"
+    },
+    "bein sports 1 hd": {
+      "tvgId": "beINSports1.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 1 ᴴᴰ"
+    },
+    "bein sports 1 sd": {
+      "tvgId": "beINSports1.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 1 SD"
+    },
+    "bein sports full hd 2": {
+      "tvgId": "beINSports2.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS Full HD 2"
+    },
+    "bein sports 2 h265": {
+      "tvgId": "beINSports2.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 2 [H265]"
+    },
+    "bein sports 2 hd": {
+      "tvgId": "beINSports2.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 2 ᴴᴰ"
+    },
+    "bein sports 2 sd": {
+      "tvgId": "beINSports2.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 2 SD"
+    },
+    "bein sports full hd 3": {
+      "tvgId": "beINSports3.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS Full HD 3"
+    },
+    "bein sports 3 h265": {
+      "tvgId": "beINSports3.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 3 [H265]"
+    },
+    "bein sports 3 hd": {
+      "tvgId": "beINSports3.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 3 ᴴᴰ"
+    },
+    "bein sports 3 sd": {
+      "tvgId": "beINSports3.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 3 SD"
+    },
+    "bein sports full hd 4": {
+      "tvgId": "beINSports4.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS Full HD 4"
+    },
+    "bein sports 4 h265": {
+      "tvgId": "beINSports4.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 4 [H265]"
+    },
+    "bein sports 4 hd": {
+      "tvgId": "beINSports4.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 4 ᴴᴰ"
+    },
+    "bein sports 4 sd": {
+      "tvgId": "beINSports4.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 4 SD"
+    },
+    "bein sports full hd 5": {
+      "tvgId": "beINSports5.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS Full HD 5"
+    },
+    "bein sports 5 h265": {
+      "tvgId": "beINSports5.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 5 [H265]"
+    },
+    "bein sports 5 hd": {
+      "tvgId": "beINSports5.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 5 ᴴᴰ"
+    },
+    "bein sports 5 sd": {
+      "tvgId": "beINSports5.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 5 SD"
+    },
+    "bein sports full hd 6": {
+      "tvgId": "beINSports6.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS Full HD 6"
+    },
+    "bein sports 6 h265": {
+      "tvgId": "beINSports6.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 6 [H265]"
+    },
+    "bein sports 6 hd": {
+      "tvgId": "beINSports6.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 6 ᴴᴰ"
+    },
+    "bein sports 6 sd": {
+      "tvgId": "beINSports6.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 6 SD"
+    },
+    "bein sports full hd 7": {
+      "tvgId": "beINSports7.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS Full HD 7"
+    },
+    "bein sports 7 h265": {
+      "tvgId": "beINSports7.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 7 [H265]"
+    },
+    "bein sports 7 hd": {
+      "tvgId": "beINSports7.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 7 ᴴᴰ"
+    },
+    "bein sports 7 sd": {
+      "tvgId": "beINSports7.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 7 SD"
+    },
+    "bein sports full hd 8": {
+      "tvgId": "beINSports8.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS Full HD 8"
+    },
+    "bein sports 8 h265": {
+      "tvgId": "beINSports8.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 8 [H265]"
+    },
+    "bein sports 8 hd": {
+      "tvgId": "beINSports8.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 8 ᴴᴰ"
+    },
+    "bein sports full hd 9": {
+      "tvgId": "beINSports9.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS Full HD 9"
+    },
+    "bein sports 9 h265": {
+      "tvgId": "beINSports9.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 9 [H265]"
+    },
+    "bein sports 9 hd": {
+      "tvgId": "beINSports9.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 9 ᴴᴰ"
+    },
+    "bein sports 9 sd": {
+      "tvgId": "beINSports9.qa@MENA",
+      "source": "iiMNM/arabic-epg + al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS 9 SD"
+    },
+    "bein sports news": {
+      "tvgId": "beINSportsNews.qa@SD",
+      "source": "al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS News"
+    },
+    "bein sports xtra 1 hd": {
+      "tvgId": "beINSportsXtra1.qa@SD",
+      "source": "al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS XTRA 1 ᴴᴰ"
+    },
+    "bein sports xtra 2 hd": {
+      "tvgId": "beINSportsXtra2.qa@SD",
+      "source": "al7omed/bein-epg",
+      "confidence": "high",
+      "displayName": "beIN SPORTS XTRA 2 ᴴᴰ"
+    },
+    "bein sport global": {
+      "tvgId": "beINSports.qa@MENA",
+      "source": "al7omed/bein-epg",
+      "confidence": "medium",
+      "displayName": "beIN Sport Global"
+    },
+    "ar bein movies 1 hd": {
+      "tvgId": "beINMovies1Premiere.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: beIN Movies 1 HD"
+    },
+    "ar bein movies 2 hd": {
+      "tvgId": "beINMovies2Action.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: beIN Movies 2 HD"
+    },
+    "ar bein movies 3 hd": {
+      "tvgId": "beINMovies3Drama.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: beIN Movies 3 HD"
+    },
+    "ar bein movies 4 hd": {
+      "tvgId": "beINMovies4Family.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: beIN Movies 4 HD"
+    },
+    "ar bein series 1 hd": {
+      "tvgId": "beINSeries1.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: beIN Series 1 HD"
+    },
+    "ar bein series 2 hd": {
+      "tvgId": "beINSeries2.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: beIN Series 2 HD"
+    },
+    "ar bein drama": {
+      "tvgId": "beINDrama1.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: beIN Drama"
+    },
+    "ar bein baraeem": {
+      "tvgId": "Baraem.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: beIN Baraeem"
+    },
+    "ar bein fatafeat hd": {
+      "tvgId": "Fatafeat.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: beIN FATAFEAT HD"
+    },
+    "ar alkass 1": {
+      "tvgId": "AlkassOne.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: Alkass 1"
+    },
+    "ar alkass 2": {
+      "tvgId": "AlkassTwo.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: Alkass 2"
+    },
+    "ar alkass 3": {
+      "tvgId": "AlkassThree.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: Alkass 3"
+    },
+    "ar alkass 4": {
+      "tvgId": "AlkassFour.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: Alkass 4"
+    },
+    "myhd mbc 1 hd": {
+      "tvgId": "MBC1.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "MYHD: MBC 1 HD"
+    },
+    "myhd mbc 2 hd": {
+      "tvgId": "MBC2.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "MYHD: MBC 2 HD"
+    },
+    "myhd mbc 3 hd": {
+      "tvgId": "MBC3.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "MYHD: MBC 3 HD"
+    },
+    "myhd mbc 4 hd": {
+      "tvgId": "MBC4.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "MYHD: MBC 4 HD"
+    },
+    "myhd mbc 5 hd": {
+      "tvgId": "MBC5.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "MYHD: MBC 5 HD"
+    },
+    "myhd mbc bollywood hd": {
+      "tvgId": "MBCBollywood.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "MYHD: MBC Bollywood HD"
+    },
+    "myhd mbc massr hd": {
+      "tvgId": "MBCMasr.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "MYHD: MBC Massr HD"
+    },
+    "myhd mbc masr 2 hd": {
+      "tvgId": "MBCMasr2.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "MYHD: MBC Masr 2 HD"
+    },
+    "myhd mbc drama hd": {
+      "tvgId": "MBCDrama.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "MYHD: MBC Drama HD"
+    },
+    "myhd mbc action hd": {
+      "tvgId": "MBCAction.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "MYHD: MBC Action HD"
+    },
+    "myhd mbc persia": {
+      "tvgId": "MBCPersia.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "MYHD: MBC Persia"
+    },
+    "osn yahala hd": {
+      "tvgId": "OSNYahala.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "medium",
+      "displayName": "OSN YaHala  HD"
+    },
+    "osn mezze": {
+      "tvgId": "OSNMezze.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "medium",
+      "displayName": "[OSN] Mezze"
+    },
+    "osn hala bil araby": {
+      "tvgId": "OSNYahalaBilArabi.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "medium",
+      "displayName": "OSN  Hala Bil Araby"
+    },
+    "osn osn comedy": {
+      "tvgId": "OSNComedy.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "medium",
+      "displayName": "[OSN] OSN Comedy"
+    },
+    "osn movies action": {
+      "tvgId": "OSNMoviesAction.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "medium",
+      "displayName": "OSN  Movies Action"
+    },
+    "osn osn showcase": {
+      "tvgId": "OSNShowcase.ae@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "medium",
+      "displayName": "OSN: osn showcase"
+    },
+    "algerian echourouk": {
+      "tvgId": "EchoroukTV.dz@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "Algerian:ECHOUROUK"
+    },
+    "algerian echorouk news": {
+      "tvgId": "EchoroukNews.dz@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "Algerian: Echorouk NEWS"
+    },
+    "algerian samira tv": {
+      "tvgId": "SamiraTV.dz@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "Algerian:SAMIRA TV"
+    },
+    "algerian bahia tv": {
+      "tvgId": "BahiaTV.dz@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "Algerian:Bahia Tv"
+    },
+    "algerian elhaya algerie": {
+      "tvgId": "ElHayatTV.dz@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "Algerian:ELHAYA-ALGERIE"
+    },
+    "algerian ennahar tv": {
+      "tvgId": "EnnaharTV.dz@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "Algerian: ENNAHAR TV"
+    },
+    "algerian ennahar": {
+      "tvgId": "EnnaharTV.dz@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "Algerian:ENNAHAR"
+    },
+    "algerian elbilad": {
+      "tvgId": "ElBiladTV.dz@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "Algerian-ELBILAD"
+    },
+    "algerian algerie3": {
+      "tvgId": "TV3.dz@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "Algerian: ALGERIE3"
+    },
+    "algerian algerie4": {
+      "tvgId": "TV4.dz@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "Algerian: ALGERIE4"
+    },
+    "algerian algerie5": {
+      "tvgId": "TV5.dz@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "Algerian: ALGERIE5"
+    },
+    "algerian algerie 8 edhakira": {
+      "tvgId": "TV8.dz@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "Algerian: Algerie 8 EDHAKIRA"
+    },
+    "ar al jazeera documentory hd": {
+      "tvgId": "AlJazeeraDocumentary.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: AL Jazeera Documentory HD"
+    },
+    "ar al jazeera documentry": {
+      "tvgId": "AlJazeeraDocumentary.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: Al Jazeera Documentry"
+    },
+    "ar al jazeera": {
+      "tvgId": "AlJazeera.qa@Arabic",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: Al Jazeera"
+    },
+    "ar al jazeera mubasher": {
+      "tvgId": "AlJazeeraMubasher.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: AL JAZEERA MUBASHER"
+    },
+    "ar aljazeera english": {
+      "tvgId": "AlJazeera.qa@English",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: AlJazeera-English"
+    },
+    "ar fr 24 arabic hd": {
+      "tvgId": "France24.fr@Arabic",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: FR 24 arabic HD"
+    },
+    "france 24 en francais": {
+      "tvgId": "France24.fr@French",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "France 24 (En Francais)"
+    },
+    "ar cbc": {
+      "tvgId": "CBC.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR:CBC"
+    },
+    "ar cbc drama": {
+      "tvgId": "CBCDrama.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR:CBC Drama"
+    },
+    "ar cbc sofra": {
+      "tvgId": "CBCSofra.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR:CBC Sofra"
+    },
+    "ar dmc": {
+      "tvgId": "DMC.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR:DMC"
+    },
+    "ar on drama": {
+      "tvgId": "OnDrama.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: ON Drama"
+    },
+    "ar on e": {
+      "tvgId": "OnE.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: ON E"
+    },
+    "ar alhayah": {
+      "tvgId": "AlhayatTV.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: Alhayah"
+    },
+    "ar mehwar": {
+      "tvgId": "ElMehwarChannel.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: Mehwar"
+    },
+    "ar alnahar": {
+      "tvgId": "AlNahar.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR:Alnahar"
+    },
+    "ar alnahar drama": {
+      "tvgId": "AlNaharDrama.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: ALnahar Drama"
+    },
+    "ar nile news": {
+      "tvgId": "NileNews.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: Nile News"
+    }
+  }
+}
