@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T16:07:57.249671+00:00",
+  "generatedAt": "2026-12-30T17:06:54.308882+00:00",
   "normalization": "Unicode NFKD, case-fold, remove combining marks, collapse non-word characters",
   "aliasCount": 99,
   "aliases": {
