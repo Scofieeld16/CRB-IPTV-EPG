@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-30T17:06:56.397348+00:00",
+  "generatedAt": "2026-12-31T12:27:38.920853+00:00",
   "normalization": "Unicode NFKD, case-fold, remove combining marks, collapse non-word characters",
   "activeOnly": true,
-  "activeAliasCount": 82,
-  "activeIdCount": 54,
-  "programmeCoveredIdCount": 61,
+  "activeAliasCount": 83,
+  "activeIdCount": 55,
+  "programmeCoveredIdCount": 62,
   "aliases": {
     "bein sports full hd 1": {
       "tvgId": "beINSports1.qa@MENA",
@@ -469,12 +469,6 @@
       "confidence": "high",
       "displayName": "AR:CBC"
     },
-    "ar cbc drama": {
-      "tvgId": "CBCDrama.eg@SD",
-      "source": "iiMNM/arabic-epg",
-      "confidence": "high",
-      "displayName": "AR:CBC Drama"
-    },
     "ar dmc": {
       "tvgId": "DMC.eg@SD",
       "source": "iiMNM/arabic-epg",
@@ -487,11 +481,23 @@
       "confidence": "high",
       "displayName": "AR: ON E"
     },
+    "ar alhayah": {
+      "tvgId": "AlhayatTV.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: Alhayah"
+    },
     "ar mehwar": {
       "tvgId": "ElMehwarChannel.eg@SD",
       "source": "iiMNM/arabic-epg",
       "confidence": "high",
       "displayName": "AR: Mehwar"
+    },
+    "ar alnahar": {
+      "tvgId": "AlNahar.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR:Alnahar"
     },
     "ar alnahar drama": {
       "tvgId": "AlNaharDrama.eg@SD",

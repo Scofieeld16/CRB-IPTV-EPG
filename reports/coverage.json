@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T17:06:54.735970+00:00",
+  "generatedAt": "2026-12-31T12:27:36.825438+00:00",
   "mappedAliases": 99,
   "mappedIds": 71,
   "sources": [
@@ -10,7 +10,7 @@
       "ok": true,
       "httpStatus": 200,
       "channelCount": 39,
-      "programmeCount": 2634,
+      "programmeCount": 2736,
       "mappedIdsCovered": 12
     },
     {
@@ -19,9 +19,9 @@
       "url": "https://raw.githubusercontent.com/iimnm/arabic-epg/output/guide.xml.gz",
       "ok": true,
       "httpStatus": 200,
-      "channelCount": 308,
-      "programmeCount": 27157,
-      "mappedIdsCovered": 61
+      "channelCount": 306,
+      "programmeCount": 24660,
+      "mappedIdsCovered": 62
     },
     {
       "id": "teleonline",
@@ -30,7 +30,7 @@
       "ok": true,
       "httpStatus": 200,
       "channelCount": 719,
-      "programmeCount": 88521,
+      "programmeCount": 86794,
       "mappedIdsCovered": 0
     }
   ],
@@ -38,7 +38,9 @@
     "AlJazeera.qa@Arabic",
     "AlJazeera.qa@English",
     "AlJazeeraDocumentary.qa@SD",
+    "AlNahar.eg@SD",
     "AlNaharDrama.eg@SD",
+    "AlhayatTV.eg@SD",
     "AlkassFour.qa@SD",
     "AlkassOne.qa@SD",
     "AlkassThree.qa@SD",
@@ -46,7 +48,6 @@
     "BahiaTV.dz@SD",
     "Baraem.qa@SD",
     "CBC.eg@SD",
-    "CBCDrama.eg@SD",
     "DMC.eg@SD",
     "EchoroukNews.dz@SD",
     "EchoroukTV.dz@SD",
@@ -99,8 +100,7 @@
   ],
   "uncoveredIds": [
     "AlJazeeraMubasher.qa@SD",
-    "AlNahar.eg@SD",
-    "AlhayatTV.eg@SD",
+    "CBCDrama.eg@SD",
     "CBCSofra.eg@SD",
     "ElHayatTV.dz@SD",
     "NileNews.eg@SD",
@@ -109,6 +109,6 @@
     "TV5.dz@SD",
     "TV8.dz@SD"
   ],
-  "coveredAliasCount": 89,
-  "uncoveredAliasCount": 10
+  "coveredAliasCount": 90,
+  "uncoveredAliasCount": 9
 }
