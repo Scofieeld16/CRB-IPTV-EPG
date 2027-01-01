@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-31T12:27:38.920853+00:00",
+  "generatedAt": "2027-01-01T12:55:48.169480+00:00",
   "normalization": "Unicode NFKD, case-fold, remove combining marks, collapse non-word characters",
   "activeOnly": true,
-  "activeAliasCount": 83,
-  "activeIdCount": 55,
-  "programmeCoveredIdCount": 62,
+  "activeAliasCount": 81,
+  "activeIdCount": 53,
+  "programmeCoveredIdCount": 60,
   "aliases": {
     "bein sports full hd 1": {
       "tvgId": "beINSports1.qa@MENA",
@@ -271,12 +271,6 @@
       "confidence": "high",
       "displayName": "AR: beIN Series 2 HD"
     },
-    "ar bein drama": {
-      "tvgId": "beINDrama1.qa@SD",
-      "source": "iiMNM/arabic-epg",
-      "confidence": "high",
-      "displayName": "AR: beIN Drama"
-    },
     "ar bein baraeem": {
       "tvgId": "Baraem.qa@SD",
       "source": "iiMNM/arabic-epg",
@@ -469,11 +463,23 @@
       "confidence": "high",
       "displayName": "AR:CBC"
     },
+    "ar cbc drama": {
+      "tvgId": "CBCDrama.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR:CBC Drama"
+    },
     "ar dmc": {
       "tvgId": "DMC.eg@SD",
       "source": "iiMNM/arabic-epg",
       "confidence": "high",
       "displayName": "AR:DMC"
+    },
+    "ar on drama": {
+      "tvgId": "OnDrama.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: ON Drama"
     },
     "ar on e": {
       "tvgId": "OnE.eg@SD",
@@ -481,29 +487,11 @@
       "confidence": "high",
       "displayName": "AR: ON E"
     },
-    "ar alhayah": {
-      "tvgId": "AlhayatTV.eg@SD",
-      "source": "iiMNM/arabic-epg",
-      "confidence": "high",
-      "displayName": "AR: Alhayah"
-    },
-    "ar mehwar": {
-      "tvgId": "ElMehwarChannel.eg@SD",
-      "source": "iiMNM/arabic-epg",
-      "confidence": "high",
-      "displayName": "AR: Mehwar"
-    },
     "ar alnahar": {
       "tvgId": "AlNahar.eg@SD",
       "source": "iiMNM/arabic-epg",
       "confidence": "high",
       "displayName": "AR:Alnahar"
-    },
-    "ar alnahar drama": {
-      "tvgId": "AlNaharDrama.eg@SD",
-      "source": "iiMNM/arabic-epg",
-      "confidence": "high",
-      "displayName": "AR: ALnahar Drama"
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:27:36.825438+00:00",
+  "generatedAt": "2027-01-01T12:55:46.250762+00:00",
   "mappedAliases": 99,
   "mappedIds": 71,
   "sources": [
@@ -10,7 +10,7 @@
       "ok": true,
       "httpStatus": 200,
       "channelCount": 39,
-      "programmeCount": 2736,
+      "programmeCount": 2760,
       "mappedIdsCovered": 12
     },
     {
@@ -19,9 +19,9 @@
       "url": "https://raw.githubusercontent.com/iimnm/arabic-epg/output/guide.xml.gz",
       "ok": true,
       "httpStatus": 200,
-      "channelCount": 306,
-      "programmeCount": 24660,
-      "mappedIdsCovered": 62
+      "channelCount": 307,
+      "programmeCount": 26536,
+      "mappedIdsCovered": 60
     },
     {
       "id": "teleonline",
@@ -29,8 +29,8 @@
       "url": "https://teleonline.github.io/epg/epg.xml.gz",
       "ok": true,
       "httpStatus": 200,
-      "channelCount": 719,
-      "programmeCount": 86794,
+      "channelCount": 724,
+      "programmeCount": 86502,
       "mappedIdsCovered": 0
     }
   ],
@@ -39,8 +39,6 @@
     "AlJazeera.qa@English",
     "AlJazeeraDocumentary.qa@SD",
     "AlNahar.eg@SD",
-    "AlNaharDrama.eg@SD",
-    "AlhayatTV.eg@SD",
     "AlkassFour.qa@SD",
     "AlkassOne.qa@SD",
     "AlkassThree.qa@SD",
@@ -48,11 +46,11 @@
     "BahiaTV.dz@SD",
     "Baraem.qa@SD",
     "CBC.eg@SD",
+    "CBCDrama.eg@SD",
     "DMC.eg@SD",
     "EchoroukNews.dz@SD",
     "EchoroukTV.dz@SD",
     "ElBiladTV.dz@SD",
-    "ElMehwarChannel.eg@SD",
     "EnnaharTV.dz@SD",
     "Fatafeat.ae@SD",
     "France24.fr@Arabic",
@@ -74,10 +72,10 @@
     "OSNShowcase.ae@SD",
     "OSNYahala.ae@SD",
     "OSNYahalaBilArabi.ae@SD",
+    "OnDrama.eg@SD",
     "OnE.eg@SD",
     "SamiraTV.dz@SD",
     "TV3.dz@SD",
-    "beINDrama1.qa@SD",
     "beINMovies1Premiere.qa@SD",
     "beINMovies2Action.qa@SD",
     "beINMovies3Drama.qa@SD",
@@ -100,15 +98,17 @@
   ],
   "uncoveredIds": [
     "AlJazeeraMubasher.qa@SD",
-    "CBCDrama.eg@SD",
+    "AlNaharDrama.eg@SD",
+    "AlhayatTV.eg@SD",
     "CBCSofra.eg@SD",
     "ElHayatTV.dz@SD",
+    "ElMehwarChannel.eg@SD",
     "NileNews.eg@SD",
-    "OnDrama.eg@SD",
     "TV4.dz@SD",
     "TV5.dz@SD",
-    "TV8.dz@SD"
+    "TV8.dz@SD",
+    "beINDrama1.qa@SD"
   ],
-  "coveredAliasCount": 90,
-  "uncoveredAliasCount": 9
+  "coveredAliasCount": 88,
+  "uncoveredAliasCount": 11
 }
