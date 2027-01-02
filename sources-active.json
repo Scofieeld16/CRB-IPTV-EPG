@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T12:55:48.169480+00:00",
+  "generatedAt": "2027-01-02T11:35:49.499959+00:00",
   "activeOnly": true,
   "description": "Only upstream XMLTV feeds with confirmed programme coverage for mapped CRB channel IDs.",
   "sources": [

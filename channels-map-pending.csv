@@ -1,6 +1,5 @@
 playlist_name,tvg_id,source,confidence,notes
 beIN Sport Global,beINSports.qa@MENA,al7omed/bein-epg,medium,Generic beIN Sports feed; verify against actual channel identity.
-AR: beIN Drama,beINDrama1.qa@SD,iiMNM/arabic-epg,high,
 OSN YaHala  HD,OSNYahala.ae@SD,iiMNM/arabic-epg,medium,Name alias appears close to the upstream channel name; verify programme coverage.
 [OSN] Mezze,OSNMezze.ae@SD,iiMNM/arabic-epg,medium,Name alias appears close to the upstream channel name; verify programme coverage.
 OSN  Hala Bil Araby,OSNYahalaBilArabi.ae@SD,iiMNM/arabic-epg,medium,Name alias appears close to the upstream channel name; verify programme coverage.
@@ -13,7 +12,5 @@ Algerian: ALGERIE5,TV5.dz@SD,iiMNM/arabic-epg,high,
 Algerian: Algerie 8 EDHAKIRA,TV8.dz@SD,iiMNM/arabic-epg,high,
 AR: AL JAZEERA MUBASHER,AlJazeeraMubasher.qa@SD,iiMNM/arabic-epg,high,
 AR:CBC Sofra,CBCSofra.eg@SD,iiMNM/arabic-epg,high,
-AR: Alhayah,AlhayatTV.eg@SD,iiMNM/arabic-epg,high,
-AR: Mehwar,ElMehwarChannel.eg@SD,iiMNM/arabic-epg,high,
 AR: ALnahar Drama,AlNaharDrama.eg@SD,iiMNM/arabic-epg,high,
 AR: Nile News,NileNews.eg@SD,iiMNM/arabic-epg,high,

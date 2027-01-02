@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:55:46.250762+00:00",
+  "generatedAt": "2027-01-02T11:35:47.428365+00:00",
   "mappedAliases": 99,
   "mappedIds": 71,
   "sources": [
@@ -10,7 +10,7 @@
       "ok": true,
       "httpStatus": 200,
       "channelCount": 39,
-      "programmeCount": 2760,
+      "programmeCount": 2780,
       "mappedIdsCovered": 12
     },
     {
@@ -19,9 +19,9 @@
       "url": "https://raw.githubusercontent.com/iimnm/arabic-epg/output/guide.xml.gz",
       "ok": true,
       "httpStatus": 200,
-      "channelCount": 307,
-      "programmeCount": 26536,
-      "mappedIdsCovered": 60
+      "channelCount": 305,
+      "programmeCount": 26332,
+      "mappedIdsCovered": 63
     },
     {
       "id": "teleonline",
@@ -29,8 +29,8 @@
       "url": "https://teleonline.github.io/epg/epg.xml.gz",
       "ok": true,
       "httpStatus": 200,
-      "channelCount": 724,
-      "programmeCount": 86502,
+      "channelCount": 723,
+      "programmeCount": 87456,
       "mappedIdsCovered": 0
     }
   ],
@@ -39,6 +39,7 @@
     "AlJazeera.qa@English",
     "AlJazeeraDocumentary.qa@SD",
     "AlNahar.eg@SD",
+    "AlhayatTV.eg@SD",
     "AlkassFour.qa@SD",
     "AlkassOne.qa@SD",
     "AlkassThree.qa@SD",
@@ -51,6 +52,7 @@
     "EchoroukNews.dz@SD",
     "EchoroukTV.dz@SD",
     "ElBiladTV.dz@SD",
+    "ElMehwarChannel.eg@SD",
     "EnnaharTV.dz@SD",
     "Fatafeat.ae@SD",
     "France24.fr@Arabic",
@@ -76,6 +78,7 @@
     "OnE.eg@SD",
     "SamiraTV.dz@SD",
     "TV3.dz@SD",
+    "beINDrama1.qa@SD",
     "beINMovies1Premiere.qa@SD",
     "beINMovies2Action.qa@SD",
     "beINMovies3Drama.qa@SD",
@@ -99,16 +102,13 @@
   "uncoveredIds": [
     "AlJazeeraMubasher.qa@SD",
     "AlNaharDrama.eg@SD",
-    "AlhayatTV.eg@SD",
     "CBCSofra.eg@SD",
     "ElHayatTV.dz@SD",
-    "ElMehwarChannel.eg@SD",
     "NileNews.eg@SD",
     "TV4.dz@SD",
     "TV5.dz@SD",
-    "TV8.dz@SD",
-    "beINDrama1.qa@SD"
+    "TV8.dz@SD"
   ],
-  "coveredAliasCount": 88,
-  "uncoveredAliasCount": 11
+  "coveredAliasCount": 91,
+  "uncoveredAliasCount": 8
 }

@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T12:55:48.169480+00:00",
+  "generatedAt": "2027-01-02T11:35:49.499959+00:00",
   "normalization": "Unicode NFKD, case-fold, remove combining marks, collapse non-word characters",
   "activeOnly": true,
-  "activeAliasCount": 81,
-  "activeIdCount": 53,
-  "programmeCoveredIdCount": 60,
+  "activeAliasCount": 84,
+  "activeIdCount": 56,
+  "programmeCoveredIdCount": 63,
   "aliases": {
     "bein sports full hd 1": {
       "tvgId": "beINSports1.qa@MENA",
@@ -271,6 +271,12 @@
       "confidence": "high",
       "displayName": "AR: beIN Series 2 HD"
     },
+    "ar bein drama": {
+      "tvgId": "beINDrama1.qa@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: beIN Drama"
+    },
     "ar bein baraeem": {
       "tvgId": "Baraem.qa@SD",
       "source": "iiMNM/arabic-epg",
@@ -486,6 +492,18 @@
       "source": "iiMNM/arabic-epg",
       "confidence": "high",
       "displayName": "AR: ON E"
+    },
+    "ar alhayah": {
+      "tvgId": "AlhayatTV.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: Alhayah"
+    },
+    "ar mehwar": {
+      "tvgId": "ElMehwarChannel.eg@SD",
+      "source": "iiMNM/arabic-epg",
+      "confidence": "high",
+      "displayName": "AR: Mehwar"
     },
     "ar alnahar": {
       "tvgId": "AlNahar.eg@SD",
